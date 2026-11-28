@@ -59,7 +59,7 @@ Completed experimental research project. Further work could include more systema
 ![Pagoda](pagoda_generatedimage.png)
 
 ### Samurai Residence
-![Samurai residence](samurairesidence_generatedimage.png)
+![Samurai residence](samurairesidence_generatediamge.png)
 
 ### Shinto Shrine
-![Shinto shrine](shintoshrine_generatediamge.png)
+![Shinto shrine](shintoshrine_generatedimage.png)
