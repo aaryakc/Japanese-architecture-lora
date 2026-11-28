@@ -42,3 +42,24 @@ Some training configuration details were not preserved, which limits exact repro
 ## Project Status
 
 Completed experimental research project. Further work could include more systematic dataset documentation, controlled image-generation experiments, and quantitative evaluation of the generated results.
+## Selected Generated Images
+
+### Buddhist Temple
+![Buddhist temple](Buddhisttemple_generatedimage.png)
+![Buddhist temple variation 2](Buddhisttemple_generatedimage2.png)
+![Buddhist temple variation 3](Buddhisttemple_generatedimage3.png)
+
+### Japanese Castle
+![Japanese castle](castle_generatedimage.png)
+
+### Machiya
+![Machiya](machiya_generatedimage.png)
+
+### Pagoda
+![Pagoda](pagoda_generatedimage.png)
+
+### Samurai Residence
+![Samurai residence](samurairesidence_generatedimage.png)
+
+### Shinto Shrine
+![Shinto shrine](shintoshrine_generatediamge.png)
